@@ -5,7 +5,7 @@ cd linux_lab
 
 touch students.txt script.sh output.txt
 
-pwd -> /home/sreenath/DevOps/linux_lab
+pwd -> /home/ritvik/DevOps/linux_lab
 
 ls -> output.txt  script.sh  students.txt
 
@@ -71,8 +71,8 @@ chmod +x script.sh
 ./script.sh 
 
 Welcome to Linux lab
-sreenath
-/home/sreenath/DevOps/linux_lab
+ritvik
+/home/ritvik/DevOps/linux_lab
 Wed Aug  5 02:40:03 PM IST 2026
 
 
@@ -93,8 +93,8 @@ sh script.sh
 
 Welcome to Linux lab
 DevOps
-sreenath
-/home/sreenath/DevOps/linux_lab
+ritvik
+/home/ritvik/DevOps/linux_lab
 Wed Aug  5 02:57:17 PM IST 2026
 
 
