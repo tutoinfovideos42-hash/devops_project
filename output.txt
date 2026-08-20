@@ -1,0 +1,100 @@
+Task 1:
+mkdir linux_lab
+
+cd linux_lab
+
+touch students.txt script.sh output.txt
+
+pwd -> /home/sreenath/DevOps/linux_lab
+
+ls -> output.txt  script.sh  students.txt
+
+Task 2:
+nano students.txt
+Alice, Python 
+Bob, Docker
+charlie, Linux
+David, Python
+Eva, Docker
+Frank, Linux
+Grace, Python
+Henry, Docker
+
+cat students.txt 
+
+Alice, Python 
+Bob, Docker
+charlie, Linux
+David, Python
+Eva, Docker
+Frank, Linux
+Grace, Python
+Henry, Docker
+
+
+Task 3:
+
+grep "Python" | students.txt
+Alice, Python 
+David, Python
+Grace, Python
+
+grep "Docker" students.txt
+Bob, Docker
+Eva, Docker
+Henry, Docker
+
+grep "Linux" students.txt
+charlie, Linux
+Frank, Linux
+
+grep "Python" students.txt | wc -l
+3
+
+cat output.txt // Shows entire content of this file
+
+
+Task 4:
+
+nano script.sh // Open script.sh shell file
+
+// Type the contents
+echo "Welcome to Linux lab"
+whoami
+pwd
+date
+
+// Grant permissions
+chmod +x script.sh
+
+// Execute the file
+./script.sh 
+
+Welcome to Linux lab
+sreenath
+/home/sreenath/DevOps/linux_lab
+Wed Aug  5 02:40:03 PM IST 2026
+
+
+Task 5:
+
+// Add environment variable 
+export COURSE_NAME="DevOps" >> ~/.zshrc // Add to ~/.zshrc to make changes permenantely
+source ~/.zshrc
+
+// Display the environment variable created
+echo $COURSE_NAME
+DevOps
+
+nano script.sh //Add echo $COURSE_NAME to the file
+
+// run the shell script
+sh script.sh  
+
+Welcome to Linux lab
+DevOps
+sreenath
+/home/sreenath/DevOps/linux_lab
+Wed Aug  5 02:57:17 PM IST 2026
+
+
